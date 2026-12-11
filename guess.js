@@ -2,7 +2,7 @@ alert("بازی حدس عدد")
 
 const randomNumber = Math.ceil(Math.random() * 100);
 let numberOfguess = 0;
-// console.log(randomNumber);
+console.log(randomNumber);
 
 const validateNumber = (value) => {
 if (isNaN(value)) {
